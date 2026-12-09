@@ -1,0 +1,28 @@
+# ---- generated data (regenerate with nasa_power_fetch.py and dataset.py) ----
+nasa_power_hourly.csv
+mldata.csv
+classdata.csv
+train.csv
+sizing_surface.csv
+*.npz
+
+# ---- trained models and fitted objects ----
+*.keras
+*.pkl
+*.h5
+
+# ---- outputs ----
+*.png
+sizing_curve.png
+fetch.log
+
+# ---- client data: uncomment to keep the load profile out of the repo ----
+# Atwine_PVsyst_essential.csv   <- uncomment if the repo ever goes public
+
+# ---- python ----
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
